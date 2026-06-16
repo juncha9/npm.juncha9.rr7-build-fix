@@ -1,0 +1,41 @@
+{
+    "name": "@juncha9/rr7-build-fix",
+    "version": "0.0.1",
+    "description": "Fix Windows backslash path separators (assetsBuildDirectory) in React Router 7 SSR build output",
+    "type": "module",
+    "main": "./lib/index.js",
+    "types": "./lib/index.d.ts",
+    "exports": {
+        ".": "./lib/index.js"
+    },
+    "bin": {
+        "rr7-build-fix": "./lib/cli.js"
+    },
+    "files": [
+        "lib"
+    ],
+    "scripts": {
+        "build": "tsup",
+        "watch": "tsup --watch"
+    },
+    "keywords": [
+        "react-router",
+        "remix",
+        "build",
+        "windows",
+        "path",
+        "postbuild",
+        "cli"
+    ],
+    "author": "juncha9",
+    "license": "MIT",
+    "publishConfig": {
+        "access": "public"
+    },
+    "devDependencies": {
+        "@types/node": "^24.0.13",
+        "tsup": "^8.5.0",
+        "typescript": "^5.8.3"
+    },
+    "dependencies": {}
+}

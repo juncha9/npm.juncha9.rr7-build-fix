@@ -1,0 +1,21 @@
+# === EOL policy ===
+# Cross-OS shell scripts: enforce the line ending each shell actually needs.
+# See the `dev-shell-script` skill for failure modes (e.g. $'\r': command not found).
+*.sh   text eol=lf
+*.bash text eol=lf
+*.bat  text eol=crlf
+*.cmd  text eol=crlf
+*.ps1  text eol=crlf
+
+# === Binary marking ===
+# Common media / archive formats — git should never try to text-merge these.
+*.png  binary
+*.jpg  binary
+*.jpeg binary
+*.gif  binary
+*.webp binary
+*.pdf  binary
+*.zip  binary
+*.gz   binary
+*.tar  binary
+*.7z   binary
